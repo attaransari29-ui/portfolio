@@ -5,17 +5,17 @@ export default function FloatingDock() {
     <div
       className="
       fixed
-      bottom-5
-      left-1/2
-      -translate-x-1/2
+      bottom-24
+      right-4
       md:left-6
-      md:translate-x-0
+      md:right-auto
       md:top-1/2
+      md:bottom-auto
       md:-translate-y-1/2
       z-[99999]
       flex
       md:flex-col
-      gap-4
+      gap-3
       "
     >
 
