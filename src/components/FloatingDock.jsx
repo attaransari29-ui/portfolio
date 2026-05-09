@@ -2,7 +2,7 @@ import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 
 export default function FloatingDock() {
   return (
-    <div className="fixed left-6 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col gap-5">
+    <div className="fixed left-6 top-1/2 -translate-y-1/2 z-40 lg:flex flex-col gap-5">
 
       <a
         href="#"
