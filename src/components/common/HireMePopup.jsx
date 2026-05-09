@@ -6,7 +6,7 @@ const HireMePopup = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 500) {
+      if (window.innerWidth >= 768 && window.scrollY > 500) {
         setShow(true);
       } else {
         setShow(false);
@@ -21,7 +21,7 @@ const HireMePopup = () => {
   if (!show) return null;
 
   return (
-    <div className="fixed bottom-24 right-6 z-50 animate-fade-in">
+    <div className="fixed bottom-24 right-6 z-40 hidden md:block">
       <div className="bg-black/80 backdrop-blur-md border border-white/10 text-white p-4 rounded-xl shadow-lg">
 
         <p className="text-sm mb-3">
@@ -41,6 +41,7 @@ const HireMePopup = () => {
         >
           Hire Me
         </a>
+
       </div>
     </div>
   );

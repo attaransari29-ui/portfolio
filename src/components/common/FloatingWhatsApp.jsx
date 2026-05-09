@@ -15,7 +15,7 @@ const FloatingWhatsApp = () => {
           source: "floating_button",
         })
       }
-      className="fixed bottom-6 right-6 z-50 group"
+      className="fixed bottom-20 left-4 md:bottom-6 md:right-6 z-50 group"
     >
       <div className="bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30 transition-all duration-300 group-hover:scale-110 animate-bounce">
 
